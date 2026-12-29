@@ -1,28 +1,30 @@
-# Awesome Fortran [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Fortran
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Foundations & Standards](#foundations-standards)
+- [Compilers](#compilers)
+- [Build Systems & Tooling](#build-systems-tooling)
+- [Numerical & Scientific Libraries](#numerical-scientific-libraries)
+- [Parallelism & HPC](#parallelism-hpc)
+- [Interoperability](#interoperability)
+- [Testing, Debugging & Profiling](#testing-debugging-profiling)
+- [Package Management](#package-management)
+- [Applications & Use Cases](#applications-use-cases)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of compilers, libraries, tools, standards, numerical frameworks, and learning resources for **Fortran**, with a focus on scientific computing, high-performance computing (HPC), and numerical analysis.
 
-## Contents
-
-- [Foundations & Standards](#foundations--standards)
-- [Compilers](#compilers)
-- [Build Systems & Tooling](#build-systems--tooling)
-- [Numerical & Scientific Libraries](#numerical--scientific-libraries)
-- [Parallelism & HPC](#parallelism--hpc)
-- [Interoperability](#interoperability)
-- [Testing, Debugging & Profiling](#testing-debugging--profiling)
-- [Package Management](#package-management)
-- [Applications & Use Cases](#applications--use-cases)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
-  
 ## Foundations & Standards
 
 - [Fortran Language Standard](https://wg5-fortran.org/) – Official ISO working group defining Fortran language standards.
@@ -97,16 +99,19 @@
 ## Learning Resources
 
 ### Tutorials
+
 - [Fortran-lang Tutorials](https://fortran-lang.org/learn/) – Modern Fortran tutorials and examples.
 - [GNU Fortran Documentation](https://gcc.gnu.org/onlinedocs/gfortran/) – Official compiler and language reference.
 - [Learn Modern Fortran](https://www.fortran90.org/) – Practical introduction to modern Fortran syntax.
 
 ### Guides
+
 - [Modern Fortran Best Practices](https://fortran-lang.org/en/learn/best_practices/) – Recommended patterns for maintainable Fortran code.
 - [HPC with Fortran](https://www.archer2.ac.uk/training/) – Training materials for Fortran in supercomputing.
 - [Numerical Recipes](http://numerical.recipes/) – Classic reference for numerical methods.
 
 ### Courses
+
 - *Scientific Computing with Fortran* – Numerical programming using modern Fortran.
 - *High-Performance Computing* – Parallel computing concepts using Fortran and MPI.
 - *Computational Physics* – Simulation-focused course leveraging Fortran.
